@@ -1,3 +1,5 @@
+
+
 # address
 
 仅限中国地区的三或四级联动地址服务（采用淘宝网地址选择器中国地址库地址信息），顶级(0)为中国，一级(1)为省级/省级行政区，二级(2)为市级，三级(3)为区/县，四级(4)为街道级别。
@@ -7,7 +9,7 @@
 使用 gradle构建,默认端口 8080
 
 # using
-配置文件 datasource.properties中该为自己的数据库连接，和redis(cache)连接即可。
+配置文件 datasource.properties中改为自己的数据库连接，和redis(cache)连接即可。
 ```bash
 gradle build
 # 在 ${projectHome}/build/libs/ 路径下找到 address-1.0.jar,执行:
